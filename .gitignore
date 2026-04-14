@@ -1,0 +1,3 @@
+crypto-tracker/.env
+.env*
+node_modules/
