@@ -12,6 +12,6 @@ A web application that provides real-time data and analytics for various cryptoc
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/crypto-dashboard.git](https://github.com/Santoshb22/CryptoTracker.git)
+   git clone [https://github.com/yourusername/crypto-dashboard.git](https://github.com/akashsonkar0014-sudo/crypto-tracker.git)
    cd crypto-dashboard
    npm install
